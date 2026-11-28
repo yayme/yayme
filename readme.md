@@ -17,7 +17,8 @@ I work at the intersection of mathematical modeling, systems, and AI — with a 
 ### Now
 
 - **KAIST** — 4th year, Department of Mathematical Sciences · School of Computing. B.S. Mathematics and Computer Science (double major), graduating Dec 2027.
-- **WorldQuant BRAIN** — Quant Research Consultant. Cross-sectional equity alpha for a long-short market-neutral book: fundamentals, analyst estimates, options analytics, volatility surfaces, news/sentiment, alternative data. **Gold Medalist, WorldQuant Challenge.**
+- **Diffusion and flow models for PDEs** — generative models that sample solution fields and learn solution operators, rather than integrating each instance from scratch. Where the governing equation enters the model, and what it buys you over a direct solver.
+- **Temporal point processes** — models for sparse, bursty event sequences: intensity parameterization, self- and mutually-exciting dynamics, and evaluation on data where the base rate is most of the signal.
 
 ---
 
@@ -60,7 +61,6 @@ Led a cross-functional KAIST team; owned technical direction. LangGraph multi-ag
 - **Bronze Medalist**, Asian Pacific Mathematical Olympiad (APMO) — 2021, 2022
 - **Jane Street Prize · Best-in-University**, Simon Marais Mathematics Competition — 2024
 - **Bronze Medalist**, National Olympiad in Informatics — 2022
-- **Gold Medalist**, WorldQuant Challenge
 - Dean's List (Top 2%) · KAIplus Scholar · ISSS Scholar
 - Top 0.1% rapid on [Chess.com](https://www.chess.com/member/adnansadik/stats/rapid)
 

@@ -8,7 +8,7 @@
 
 ---
 
-Mathematics + Computer Science @ KAIST · IMO Bronze '20 '21 ·ML @HayanMind · AI @Huawei · Computational Mathematics @IBS
+Mathematics + Computer Science @ KAIST · International Mathematical Olympiad Bronze '20 '21 · ML @HayanMind · AI @Huawei · Computational Mathematics @IBS
 
 I work at the intersection of mathematical modeling, systems, and AI — with a bias toward problems where theory actually constrains what you can build, and where you find out quickly whether you were right.
 
@@ -25,8 +25,8 @@ I work at the intersection of mathematical modeling, systems, and AI — with a 
 
 | | |
 |---|---|
-| **HayanMind** — ML Engineer Intern, R&D <br/>*Jun–Aug 2026* | Dynamic pricing on Contextual Thompson Sampling with Transformer sequential encoders. Hawkes processes for rare-event purchase modeling — **+46% PR-AUC** on sparse data. Off-policy evaluation via counterfactual simulators and regret curves; proposed a cost-aware retraining policy framework. |
-| **Huawei** — R&D Intern, Hong Kong <br/>*Jan–Mar 2026* | LLM inference algorithms for hybrid attention/Mamba architectures. CUDA kernels, KV cache management, throughput/latency/memory optimization in C++ across vLLM, SGLang and TensorRT. Owned benchmarking and profiling of the serving path. |
+| **HayanMind** — ML Engineer Intern, R&D <br/>*Jun–Aug 2026* | Dynamic pricing on Contextual Thompson Sampling with Transformer sequential encoders. Hawkes processes for rare-event purchase modeling — **+46% PR-AUC** on sparse data. Off-policy evaluation via counterfactual simulators and regret curves; proposed a custom canary deployment strategy for releasing pricing policies, and a cost-aware retraining framework. |
+| **Huawei** — R&D Intern, Hong Kong <br/>*Jan–Mar 2026* | LLM inference algorithms for hybrid attention/Mamba architectures. CUDA kernels, KV cache management, throughput/latency/memory optimization in C++ across vLLM and SGLang. Owned benchmarking and profiling of the serving path. |
 | **IBS** — ML Research Intern <br/>Center for Mathematical and Computational Sciences · *Dec 2024–Dec 2025* | Deep learning for sleep disorder classification from multimodal physiological time series; inductive bias design under limited data. Stochastic modeling of non-Markovian delays in birth–death processes via likelihood methods and physics-informed neural networks. |
 
 ---
@@ -46,20 +46,20 @@ I work at the intersection of mathematical modeling, systems, and AI — with a 
 **[Sparse Attention CUDA Kernel](https://github.com/yayme/CUDA-kernel)**
 Longformer-style sparse attention with Flash Attention online softmax. 1.4–1.8× speedup, O(n·w) complexity, O(1) per-thread memory. Benchmarked against dense PyTorch attention on T4.
 
-**[Yut AI](https://github.com/yayme/COE-Yutnori)**
-Minimax agent with Bayesian-optimized policy weights for the Korean board game Yutnori. 56.5% win rate over baseline.
+**[Volatility Inference with SDEs and Data Assimilation](https://github.com/yayme/Volatility-Inference-with-SDEs-Data-Assimilation)**
+Latent crypto volatility estimated online as a mean-reverting SDE filtered with Kalman and particle filters, benchmarked against GARCH(1,1) and GARCH(2,2) out of sample. Heston-style and Ornstein–Uhlenbeck pipelines; traced the R² gap between them to autocorrelation in the target.
 
-**Multi-Agent AI Wellness Platform** — *funded by Samsung Insurance Lifenology Lab*
-Led a cross-functional entrepreneurial team; owned technical direction. LangGraph multi-agent orchestration with RAG under human-in-the-loop decision constraints.
+**[Multi-Agent AI Wellness Platform](https://www.lifenologylab.co.kr/project/project3_Connection_9.php)** — *Samsung Life Insurance · LIFENOLOGY LAB Industry–Academia Programme · Apr–Sep 2026*
+Led a cross-functional KAIST team; owned technical direction. LangGraph multi-agent orchestration with RAG over each user's own history, on Samsung Health wearable data, under human-in-the-loop decision constraints.
 
 ---
 
 ### Honors
 
-- **Bronze Medalist**, International Mathematical Olympiad (IMO) — 2020, 2021
+- **Bronze Medalist**, International Mathematical Olympiad — 2020, 2021
 - **Bronze Medalist**, Asian Pacific Mathematical Olympiad (APMO) — 2021, 2022
 - **Jane Street Prize · Best-in-University**, Simon Marais Mathematics Competition — 2024
-- **Bronze Medalist**, Bangladesh Olympiad in Informatics — 2022
+- **Bronze Medalist**, National Olympiad in Informatics — 2022
 - **Gold Medalist**, WorldQuant Challenge
 - Dean's List (Top 2%) · KAIplus Scholar · ISSS Scholar
 - Top 0.1% rapid on [Chess.com](https://www.chess.com/member/adnansadik/stats/rapid)
@@ -69,7 +69,7 @@ Led a cross-functional entrepreneurial team; owned technical direction. LangGrap
 ### Stack
 
 `Python` `C++` `CUDA` `C` `F#` `Scala` `SQL` `JavaScript`
-`PyTorch` `NumPy` `pandas` `SciPy` `scikit-learn` `vLLM` `SGLang` `TensorRT` `LangGraph`
+`PyTorch` `NumPy` `pandas` `SciPy` `scikit-learn` `vLLM` `SGLang` `LangGraph`
 `PostgreSQL` `Docker` `FastAPI` `Django`
 
 ---
